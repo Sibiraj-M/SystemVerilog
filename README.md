@@ -1,5 +1,7 @@
 # SystemVerilog language examples
 
+[Sibiraj M · RTL & Verification Portfolio](https://github.com/Sibiraj-M/Protocol/blob/main/PORTFOLIO.md) · [LinkedIn](https://www.linkedin.com/in/sibirajmuhunthan/)
+
 Small examples for learning the language features used in verification environments. Open one example at a time in a SystemVerilog simulator.
 
 | Topic | Examples to explore |
