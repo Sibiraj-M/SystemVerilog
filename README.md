@@ -14,6 +14,7 @@ Small examples for learning the language features used in verification environme
 
 ## From classes to a testbench
 
-Start with object copying. When two handles refer to the same transaction, changing a field through one handle affects what the other sees. Trace that behavior in the [half-adder generator](https://github.com/Sibiraj-M/SystemVerilog-Verification/blob/main/01.Half_Adder/04.Generator.sv), where the transaction is constructed before the loop and randomized on each iteration.
+When two handles refer to the same transaction, changing one object can change the data seen by a consumer. The [half-adder generator](https://github.com/Sibiraj-M/SystemVerilog-Verification/blob/main/01.Half_Adder/04.Generator.sv) creates a new transaction inside each iteration before putting it in a mailbox.
 
-[Browse the verification environment](https://github.com/Sibiraj-M/SystemVerilog-Verification)
+The [super keyword example](07.OOPS/01.Classes/031.SUPER_KEYWORD.sv) calls the base constructor and extends a virtual method. Its self-check expects `address=12 data=34`.
+
